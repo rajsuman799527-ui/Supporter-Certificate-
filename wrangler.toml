@@ -7,9 +7,5 @@ binding = "DB"
 database_name = "sup-cert"
 database_id = "5aa5b847-58e3-4b25-a011-31057ce69561"
 
-[[r2_buckets]]
-binding = "BUCKET"
-bucket_name = "gtb-uploads"
-
 [vars]
 ADMIN_EMAIL = "globalteenbuilders.offical@gmail.com"
