@@ -1,0 +1,15 @@
+name = "gtb-certificates"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gtb-certs"
+database_id = "PASTE_YOUR_D1_ID_HERE"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "gtb-uploads"
+
+[vars]
+ADMIN_EMAIL = "globalteenbuilders.offical@gmail.com"
